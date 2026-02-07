@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47eddeeb51918f041a826f697079e960, type: 3}
+  m_Name: BlockTheme
+  m_EditorClassIdentifier: 
+  data:
+  - skinID: BlockTheme_1
+    skinType: 2
+    skin: {fileID: 21300000, guid: 72987f0e8a5e63c4b82e8aa70cf69ee1, type: 3}
+    cost: 0
+    skinIndex: 0
+    isFree: 1
+    isPurchased: 1
+    isSelected: 0
+  - skinID: BlockTheme_2
+    skinType: 2
+    skin: {fileID: 21300000, guid: 6c84a79ad9a746e4caa49df6f50e61e4, type: 3}
+    cost: 1000
+    skinIndex: 1
+    isFree: 0
+    isPurchased: 1
+    isSelected: 0
+  - skinID: BlockTheme_3
+    skinType: 2
+    skin: {fileID: 21300000, guid: b70d20ff79d2f1444baf34f19022826f, type: 3}
+    cost: 2500
+    skinIndex: 2
+    isFree: 0
+    isPurchased: 1
+    isSelected: 0
+  - skinID: BlockTheme_4
+    skinType: 2
+    skin: {fileID: 21300000, guid: 5bd4121e9db3efa438c2904b549769c3, type: 3}
+    cost: 5000
+    skinIndex: 3
+    isFree: 0
+    isPurchased: 1
+    isSelected: 0
+  - skinID: BlockTheme_5
+    skinType: 2
+    skin: {fileID: 21300000, guid: d0d27f0569b1e644695985deaa142879, type: 3}
+    cost: 8000
+    skinIndex: 4
+    isFree: 0
+    isPurchased: 1
+    isSelected: 0
+  - skinID: BlockTheme_6
+    skinType: 2
+    skin: {fileID: 21300000, guid: d68f6780ceb4a9d4491e752aa0c35d4c, type: 3}
+    cost: 12000
+    skinIndex: 5
+    isFree: 0
+    isPurchased: 1
+    isSelected: 1
+  - skinID: BlockTheme_7
+    skinType: 2
+    skin: {fileID: 21300000, guid: 197eaae486f009b4ab2c614433ac4a56, type: 3}
+    cost: 15000
+    skinIndex: 6
+    isFree: 0
+    isPurchased: 1
+    isSelected: 0

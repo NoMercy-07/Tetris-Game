@@ -1,0 +1,675 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8da912ec1946e943bced5c88caa4f16, type: 3}
+  m_Name: Classic
+  m_EditorClassIdentifier: 
+  LevelDetails:
+  - Level: 1
+    LevelValue: 50
+    IsLocked: 0
+    CoinValue: 50
+    LevelPrefab: {fileID: 8377504326170376948, guid: 690954e6351c5334595a068437d821d7, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 50
+    TimeLimit: 120
+    MoveLimit: 50
+  - Level: 2
+    LevelValue: 75
+    IsLocked: 1
+    CoinValue: 100
+    LevelPrefab: {fileID: 5552784933851455599, guid: 12bf2ca49db09bc4186b04dbc021f296, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 100
+    TimeLimit: 120
+    MoveLimit: 50
+  - Level: 3
+    LevelValue: 100
+    IsLocked: 1
+    CoinValue: 200
+    LevelPrefab: {fileID: 8484766186395835661, guid: 54b07e50a43f0f643a294ebfe5ad7593, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 200
+    TimeLimit: 120
+    MoveLimit: 50
+  - Level: 4
+    LevelValue: 150
+    IsLocked: 1
+    CoinValue: 250
+    LevelPrefab: {fileID: 7639303499679270672, guid: 61bbd4e7d06369d498b0d6d217fbabab, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 250
+    TimeLimit: 120
+    MoveLimit: 50
+  - Level: 5
+    LevelValue: 200
+    IsLocked: 1
+    CoinValue: 400
+    LevelPrefab: {fileID: 3248092052220181161, guid: 41c8279fb32f9974b970e366f5736f78, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 10
+    ScoreToReach: 400
+    TimeLimit: 120
+    MoveLimit: 50
+  - Level: 6
+    LevelValue: 275
+    IsLocked: 1
+    CoinValue: 500
+    LevelPrefab: {fileID: 8300538833153552441, guid: 8e4e602f49769164283d98eb140e0a06, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 13
+    ScoreToReach: 500
+    TimeLimit: 300
+    MoveLimit: 100
+  - Level: 7
+    LevelValue: 350
+    IsLocked: 1
+    CoinValue: 600
+    LevelPrefab: {fileID: 1728295304378783101, guid: 1919c3266b619094dad4e694caf36a5d, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 17
+    ScoreToReach: 600
+    TimeLimit: 300
+    MoveLimit: 100
+  - Level: 8
+    LevelValue: 450
+    IsLocked: 1
+    CoinValue: 750
+    LevelPrefab: {fileID: 3357813155081302695, guid: 8be23a04e69de0643a41de4fe1244b12, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 22
+    ScoreToReach: 750
+    TimeLimit: 300
+    MoveLimit: 100
+  - Level: 9
+    LevelValue: 550
+    IsLocked: 1
+    CoinValue: 1000
+    LevelPrefab: {fileID: 274374309534580601, guid: bee5146caacee424895727e9dbc8cb12, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 11
+    ScoreToReach: 1000
+    TimeLimit: 300
+    MoveLimit: 100
+  - Level: 10
+    LevelValue: 700
+    IsLocked: 1
+    CoinValue: 1200
+    LevelPrefab: {fileID: 4771915353486299372, guid: d3b8987e775d1e6429097ba89783816b, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 15
+    ScoreToReach: 1200
+    TimeLimit: 300
+    MoveLimit: 100
+  - Level: 11
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 2500
+    LevelPrefab: {fileID: 8377504326170376948, guid: 6e128f9e0becbce48a12ab0aada2be5f, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 2500
+    TimeLimit: 300
+    MoveLimit: 150
+  - Level: 12
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 2800
+    LevelPrefab: {fileID: 5552784933851455599, guid: 7113172f961c8f74fae4e7102e89d857, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 2800
+    TimeLimit: 300
+    MoveLimit: 150
+  - Level: 13
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3000
+    LevelPrefab: {fileID: 8484766186395835661, guid: 8725648172233b54595f4d0d1fdf638a, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3000
+    TimeLimit: 300
+    MoveLimit: 150
+  - Level: 14
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3300
+    LevelPrefab: {fileID: 7639303499679270672, guid: b73ef9987b4ba784ea6106d0ed4d574d, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3300
+    TimeLimit: 300
+    MoveLimit: 150
+  - Level: 15
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3500
+    LevelPrefab: {fileID: 3248092052220181161, guid: 90c024fe63ae2904781ab90a90198b34, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3500
+    TimeLimit: 300
+    MoveLimit: 150
+  - Level: 16
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3800
+    LevelPrefab: {fileID: 8300538833153552441, guid: 946485fcce54ab7439f801ac84572017, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3800
+    TimeLimit: 300
+    MoveLimit: 200
+  - Level: 17
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4000
+    LevelPrefab: {fileID: 1728295304378783101, guid: 9bfb27445d665844f9a1e8aa9a34ace4, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4000
+    TimeLimit: 300
+    MoveLimit: 200
+  - Level: 18
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4200
+    LevelPrefab: {fileID: 3357813155081302695, guid: 945f98c45f1b4514d8830ff69e73cbc7, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4200
+    TimeLimit: 300
+    MoveLimit: 200
+  - Level: 19
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4500
+    LevelPrefab: {fileID: 274374309534580601, guid: f056e2ab1fb0dd14ba7b8de357e9aa6c, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4500
+    TimeLimit: 300
+    MoveLimit: 200
+  - Level: 20
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 5000
+    LevelPrefab: {fileID: 4771915353486299372, guid: deeeceb3d4927ce42909d709f87ccd14, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 5000
+    TimeLimit: 300
+    MoveLimit: 250
+  - Level: 21
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 700
+    LevelPrefab: {fileID: 1317352856018605290, guid: 4c5ee3ec5e976fa439b21989a899f653, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 700
+    TimeLimit: 420
+    MoveLimit: 100
+  - Level: 22
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 1000
+    LevelPrefab: {fileID: 3306927492130659970, guid: cd5b60108d5583f45b5f3ff73728f152, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 1000
+    TimeLimit: 420
+    MoveLimit: 100
+  - Level: 23
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 1200
+    LevelPrefab: {fileID: 8934727346021843028, guid: 55d61f1ea388ea645a5a0c4783def5c3, type: 3}
+    TargetType: 1
+    GameMode: 0
+    LinesToDestroy: 0
+    ScoreToReach: 1200
+    TimeLimit: 420
+    MoveLimit: 0
+  - Level: 24
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 1500
+    LevelPrefab: {fileID: 3915691847509372465, guid: 518e87fd2db029f4198e7ba0745f2816, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 1500
+    TimeLimit: 420
+    MoveLimit: 100
+  - Level: 25
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 1800
+    LevelPrefab: {fileID: 6932272811688912893, guid: 233bdf8ad19cef648ba26734cf69d005, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 1800
+    TimeLimit: 420
+    MoveLimit: 100
+  - Level: 26
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 2100
+    LevelPrefab: {fileID: 7738436450588245791, guid: d3f9376128321834c92c00e22fad7c52, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 2100
+    TimeLimit: 420
+    MoveLimit: 150
+  - Level: 27
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 2400
+    LevelPrefab: {fileID: 3949136527865965387, guid: e50d9f3ff544a00468473eee3c31bb2c, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 2400
+    TimeLimit: 420
+    MoveLimit: 150
+  - Level: 28
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 2500
+    LevelPrefab: {fileID: 9172196162257903046, guid: 7220d70e4801115438a91743acd019b4, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 2500
+    TimeLimit: 420
+    MoveLimit: 150
+  - Level: 29
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 2800
+    LevelPrefab: {fileID: 8254496672953835679, guid: 8a46503506e38424f82b5dd31de7708c, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 2800
+    TimeLimit: 420
+    MoveLimit: 150
+  - Level: 30
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3100
+    LevelPrefab: {fileID: 4771915353486299372, guid: 9a08a6a953fd25d4da9b338b7282efd2, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3100
+    TimeLimit: 420
+    MoveLimit: 150
+  - Level: 31
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3500
+    LevelPrefab: {fileID: 3804811081901639386, guid: 6fa03a179d503804a98683fee803b1a5, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3500
+    TimeLimit: 420
+    MoveLimit: 200
+  - Level: 32
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3700
+    LevelPrefab: {fileID: 7072917165524534793, guid: 4882c18ccb5c30b419aa5a5aa9c1a830, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3700
+    TimeLimit: 420
+    MoveLimit: 200
+  - Level: 33
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4000
+    LevelPrefab: {fileID: 3361243412742759427, guid: ca68d40b9a5027f41a57ed2625f702ff, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4000
+    TimeLimit: 420
+    MoveLimit: 200
+  - Level: 34
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4200
+    LevelPrefab: {fileID: 6452620485869871001, guid: b1f046463fc659245b2d41346f7927ca, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4200
+    TimeLimit: 420
+    MoveLimit: 200
+  - Level: 35
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4500
+    LevelPrefab: {fileID: 3886371369758000123, guid: 8c6b2e66f5b714f4c95064be1ebf03ca, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4500
+    TimeLimit: 420
+    MoveLimit: 200
+  - Level: 36
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4800
+    LevelPrefab: {fileID: 8798719713235920342, guid: f8810e25ce05e2843b3c4b886d2409ea, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4800
+    TimeLimit: 420
+    MoveLimit: 200
+  - Level: 37
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 5000
+    LevelPrefab: {fileID: 2038528355638650742, guid: 31be492ec8b672d4b8807cb78bba8b21, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 5000
+    TimeLimit: 420
+    MoveLimit: 250
+  - Level: 38
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 1000
+    LevelPrefab: {fileID: 8904158561665668164, guid: 48efb39d109e184429fe1c15d1b6fd90, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 1000
+    TimeLimit: 600
+    MoveLimit: 100
+  - Level: 39
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 1500
+    LevelPrefab: {fileID: 5591635292544670008, guid: 9eb3658bc8d37484fbd9e68150b61337, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 1500
+    TimeLimit: 600
+    MoveLimit: 100
+  - Level: 40
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 2000
+    LevelPrefab: {fileID: 4771915353486299372, guid: bc0531982bcc5444aab3428f9dce38dc, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 2000
+    TimeLimit: 600
+    MoveLimit: 100
+  - Level: 41
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 2500
+    LevelPrefab: {fileID: 4016674520556328838, guid: e76665c5fb20b83409a4e0e30d88a3f0, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 2500
+    TimeLimit: 600
+    MoveLimit: 150
+  - Level: 42
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3000
+    LevelPrefab: {fileID: 3015286920655595987, guid: d05f8060e302774489e7bff9d21ec552, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3000
+    TimeLimit: 600
+    MoveLimit: 150
+  - Level: 43
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3500
+    LevelPrefab: {fileID: 7968003460713657763, guid: c7412274f91ce374bae815fa8a7a1e06, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3500
+    TimeLimit: 600
+    MoveLimit: 150
+  - Level: 44
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4000
+    LevelPrefab: {fileID: 3996283410998353602, guid: ed581d4643fef554a81712c19d4631d7, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4000
+    TimeLimit: 600
+    MoveLimit: 200
+  - Level: 45
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4500
+    LevelPrefab: {fileID: 6853239224554283755, guid: 80734f400fc77bb4d808ea4decc9fb3a, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4500
+    TimeLimit: 600
+    MoveLimit: 200
+  - Level: 46
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 5000
+    LevelPrefab: {fileID: 9057675207783166308, guid: aecffa9b3eec6944ebd52c062bc53e48, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 5000
+    TimeLimit: 600
+    MoveLimit: 250
+  - Level: 47
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 1200
+    LevelPrefab: {fileID: 900514372963811529, guid: 7b29e1616c5e2654eae6dd3c558c53d0, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 1200
+    TimeLimit: 720
+    MoveLimit: 100
+  - Level: 48
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 2400
+    LevelPrefab: {fileID: 1229346827526451526, guid: 3624d0687113a8f43b6eb02d7f4a690b, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 2400
+    TimeLimit: 720
+    MoveLimit: 100
+  - Level: 49
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3600
+    LevelPrefab: {fileID: 4408892524757838963, guid: e37c5016f7a43934cbb9330086fd99c6, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3600
+    TimeLimit: 720
+    MoveLimit: 150
+  - Level: 50
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4800
+    LevelPrefab: {fileID: 3265787962030842792, guid: a41d4a458dce75a4bbbb9c8702f0e623, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4800
+    TimeLimit: 720
+    MoveLimit: 200
+  - Level: 51
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 5000
+    LevelPrefab: {fileID: 1547969696931834630, guid: 9712d76dedd72eb4aa390e3c9112463c, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 5000
+    TimeLimit: 720
+    MoveLimit: 250
+  - Level: 52
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 1500
+    LevelPrefab: {fileID: 8289069911006752471, guid: a151dfa9b4c10214986c5636769456c1, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 1500
+    TimeLimit: 900
+    MoveLimit: 100
+  - Level: 53
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 3000
+    LevelPrefab: {fileID: 7231029688080732144, guid: 39a43bcd33f0b5b4087f271ece7806d6, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 3000
+    TimeLimit: 900
+    MoveLimit: 100
+  - Level: 54
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 4500
+    LevelPrefab: {fileID: 471267656492332840, guid: d091d3032f0e5014bb3057eef4952420, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 4500
+    TimeLimit: 900
+    MoveLimit: 150
+  - Level: 55
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 5000
+    LevelPrefab: {fileID: 3145701518284214726, guid: 30b433d51de39754a965edfc5e8d78c8, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 5000
+    TimeLimit: 900
+    MoveLimit: 250
+  - Level: 56
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 7500
+    LevelPrefab: {fileID: 1190581073449990586, guid: cb72153b4fbbcb1468d6bf1c0989b66c, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 7500
+    TimeLimit: 900
+    MoveLimit: 300
+  - Level: 57
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 10000
+    LevelPrefab: {fileID: 2820992155141086776, guid: e3f02d29b0f830744b975f3f8316fd1a, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 10000
+    TimeLimit: 900
+    MoveLimit: 350
+  - Level: 58
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 12000
+    LevelPrefab: {fileID: 6605149455080959585, guid: fed922f4ae349774d9a11c020892e71e, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 12000
+    TimeLimit: 900
+    MoveLimit: 400
+  - Level: 59
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 13000
+    LevelPrefab: {fileID: 7615585449750295652, guid: 0f60d47261dd8c943b7a10fc97c6e2dc, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 13000
+    TimeLimit: 900
+    MoveLimit: 450
+  - Level: 60
+    LevelValue: 0
+    IsLocked: 1
+    CoinValue: 15000
+    LevelPrefab: {fileID: 4771915353486299372, guid: 29bd3631bff6d4c46b2680e3c968a222, type: 3}
+    TargetType: 1
+    GameMode: 1
+    LinesToDestroy: 0
+    ScoreToReach: 15000
+    TimeLimit: 900
+    MoveLimit: 500

@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - FxTemporaire
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - MapsBG
+  - TIleMaps
+  - Particle
+  - 
+  - Tutorial
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: MapsBG
+    uniqueID: 79991925
+    locked: 0
+  - name: TileMaps
+    uniqueID: 576246479
+    locked: 0
+  - name: UIbackground
+    uniqueID: 1655076009
+    locked: 0
+  - name: Particles
+    uniqueID: 3895495707
+    locked: 0
+  - name: Tutorial
+    uniqueID: 1425500353
+    locked: 0
+  - name: PopUps
+    uniqueID: 2902390075
+    locked: 0
+  - name: GameTuT
+    uniqueID: 2068432727
+    locked: 0
